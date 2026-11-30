@@ -65,3 +65,65 @@
     font-size: 16px;
   }
 }
+.service-overview p {
+  max-width: 850px;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.service-page h2 {
+  margin-bottom: 24px;
+}
+
+.offering-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.offering-card {
+  padding: 25px;
+  border: 1px solid #d5dce5;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.05);
+}
+
+.offering-card svg {
+  color: #4686c6;
+  margin-bottom: 15px;
+}
+
+.offering-card h3 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.benefit-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.benefit-list svg {
+  color: #4686c6;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .offering-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .offering-grid {
+    grid-template-columns: 1fr;
+  }
+}

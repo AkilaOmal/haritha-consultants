@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { services } from '../data/services';
 import './ServicePage.css';
 
@@ -50,12 +50,56 @@ function ServicePage() {
       </section>
 
       {/* Service Overview */}
-      <section className="section">
-        <div className="container">
-          <h2>Service Overview</h2>
-          <p>{service.description}</p>
-        </div>
-      </section>
+     {/* Service Overview */}
+<section className="section service-overview">
+  <div className="container">
+    <span className="eyebrow dark">Our Expertise</span>
+
+    <h2>Service Overview</h2>
+
+    <p>{service.overview || service.description}</p>
+  </div>
+</section>
+
+{/* Service Offerings */}
+{service.offerings && (
+  <section className="section service-offerings">
+    <div className="container">
+
+      <h2>What We Offer</h2>
+
+      <div className="offering-grid">
+        {service.offerings.map((offering) => (
+          <div className="offering-card" key={offering}>
+            <CheckCircle2 size={24} />
+            <h3>{offering}</h3>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+)}
+
+{/* Service Benefits */}
+{service.benefits && (
+  <section className="section service-benefits">
+    <div className="container">
+
+      <h2>Benefits of Our Service</h2>
+
+      <ul className="benefit-list">
+        {service.benefits.map((benefit) => (
+          <li key={benefit}>
+            <CheckCircle2 size={20} />
+            <span>{benefit}</span>
+          </li>
+        ))}
+      </ul>
+
+    </div>
+  </section>
+)}
 
     </main>
   );

@@ -1,9 +1,38 @@
 export const services = [
   {
-    slug: 'mep-design',
-    title: 'MEP Design',
-    description: 'Mechanical, electrical and public health design for new build, refurbishment and fit-out.',
-  },
+  slug: 'mep-design',
+
+  title: 'MEP Design',
+
+  description:
+    'Mechanical, electrical and public health design for new build, refurbishment and fit-out.',
+
+  overview:
+    'Haritha Consultants provides MEP design solutions that support efficient, sustainable and functional buildings. Our approach focuses on coordinating mechanical, electrical and public health systems to meet project requirements.',
+
+  offerings: [
+    'Mechanical and HVAC design',
+    'Electrical system design',
+    'Public health and plumbing design',
+    'Building services coordination',
+    'Energy-efficient system design',
+    'Technical drawings and documentation',
+  ],
+
+  benefits: [
+    'Improved building performance',
+    'Energy-efficient engineering solutions',
+    'Better coordination between building systems',
+    'Support for regulatory compliance',
+    'Practical and sustainable design',
+  ],
+
+  relatedServices: [
+    'bim-modelling-cad-drafting',
+    'energy-modelling-simulation',
+    'underfloor-heating-design',
+  ],
+},
   {
     slug: 'underfloor-heating-design',
     title: 'Underfloor Heating Design',
