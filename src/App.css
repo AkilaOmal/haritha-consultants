@@ -1021,3 +1021,6 @@
     padding: 0.8rem 0.95rem;
   }
 }
+section[id] {
+  scroll-margin-top: 100px;
+}

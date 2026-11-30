@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Menu, MoonStar, SunMedium, X } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const navItems = [
   { label: 'Home', href: '/#home' },
@@ -17,7 +18,7 @@ function Header({ theme, setTheme }) {
     <header className="topbar">
       <div className="container nav-bar">
 
-        <a href="/#home" className="brand"
+        <Link to="/#home" className="brand"
           aria-label="Haritha Consultants home">
           <img
             src="/haritha-logo.webp"
@@ -26,20 +27,20 @@ function Header({ theme, setTheme }) {
           <span className="brand-text">
             Haritha Consultants
           </span>
-        </a>
+        </Link>
 
         <nav
           className={`nav ${menuOpen ? 'open' : ''}`}
           aria-label="Main navigation"
         >
           {navItems.map((item) => (
-            <a
+            <Link
               key={item.label}
-              href={item.href}
+              to={item.href}
               onClick={() => setMenuOpen(false)}
             >
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -67,9 +68,9 @@ function Header({ theme, setTheme }) {
             </span>
           </button>
 
-          <a className="primary-btn nav-cta" href="/#contact">
+          <Link className="primary-btn nav-cta" to="/#contact">
             Request a Quote
-          </a>
+          </Link>
         </div>
 
         <button

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Link } from 'react-router-dom';
 import ServicePage from './pages/ServicePage.jsx';
 import emailjs from '@emailjs/browser';
 import Layout from './components/Layout.jsx';
@@ -14,6 +14,12 @@ import {
   Leaf,
   Mail,
   MapPin,
+  Flame,
+  Layers,
+  Calculator,
+  FileCheck,
+  Droplets,
+  Zap,
   
   
   Phone,
@@ -39,34 +45,84 @@ const trustPoints = [
   { icon: Leaf, label: 'Sustainability-led thinking' },
 ];
 
+
 const services = [
+  {
+    icon: Building2,
+    title: 'MEP Design',
+    description:
+      'Mechanical, electrical and public health design for building projects.',
+    href: '/services/mep-design',
+  },
+  {
+    icon: Flame,
+    title: 'Underfloor Heating Design',
+    description:
+      'Efficient heating system design and room-by-room heat loss calculations.',
+    href: '/services/underfloor-heating-design',
+  },
+  {
+    icon: Layers,
+    title: 'BIM Modelling and CAD Drafting',
+    description:
+      'Professional BIM modelling, clash detection and CAD drawing services.',
+    href: '/services/bim-modelling-cad-drafting',
+  },
+  {
+    icon: Calculator,
+    title: 'Mechanical Estimating and BoQ',
+    description:
+      'Mechanical cost estimation, quantity take-offs and bills of quantities.',
+    href: '/services/mechanical-estimating-boq',
+  },
   {
     icon: Gauge,
     title: 'SAP Calculations',
     description:
-      'Accurate energy performance calculations and technical reporting to support compliant building design.',
-    href: 'https://haritha.co.uk/services/',
+      'Accurate energy performance calculations and technical reporting.',
+    href: '/services/sap-calculations',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'SBEM / DSM Calculations',
+    description:
+      'Energy performance and compliance calculations for non-domestic buildings.',
+    href: '/services/sbem-dsm-calculations',
+  },
+  {
+    icon: FileCheck,
+    title: 'Domestic EPC Assessments',
+    description:
+      'Energy Performance Certificates for new and existing residential buildings.',
+    href: '/services/domestic-epc',
+  },
+  {
+    icon: Droplets,
+    title: 'Part G Water Efficiency',
+    description:
+      'Water efficiency calculations to support residential building compliance.',
+    href: '/services/part-g-water-efficiency',
+  },
+  {
+    icon: Sparkles,
+    title: 'TM59 / Part O Overheating',
+    description:
+      'Thermal comfort analysis and overheating risk assessments.',
+    href: '/services/tm59-part-o-overheating',
   },
   {
     icon: SunMedium,
     title: 'Daylight / Sunlight Assessment',
     description:
-      'BRE 209-compliant daylight and sunlight reviews to help shape well-lit, comfortable projects.',
-    href: 'https://haritha.co.uk/services/',
+      'Daylight, sunlight and overshadowing assessments for building projects.',
+    href: '/services/daylight-sunlight-assessment',
   },
   {
-    icon: Sparkles,
-    title: 'TM59 / Part O Overheating Assessments',
+    icon: Zap,
+    title: 'Energy Modelling and Simulation',
     description:
-      'Thermal comfort analysis that supports overheating risk assessment and design optimisation.',
-    href: 'https://haritha.co.uk/services/',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'SBEM / DSM Calculation Services',
-    description:
-      'Building compliance calculations designed to help projects align with performance and regulatory requirements.',
-    href: 'https://haritha.co.uk/services/',
+      'Building energy modelling to support efficient and sustainable design.',
+    href: '/services/energy-modelling-simulation',
   },
 ];
 
@@ -318,9 +374,9 @@ function HomePage() {
                 </li>
               </ul>
 
-              <a href="#contact" className="secondary-btn">
+              <Link to="/#contact" className="secondary-btn">
                 Learn More About Us
-              </a>
+              </Link>
             </div>
           </div>
         </section>

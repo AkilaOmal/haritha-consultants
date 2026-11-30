@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 const navItems = [
   { label: 'Home', href: '/#home' },
   { label: 'Services', href: '/#services' },
@@ -14,7 +15,7 @@ function Footer() {
 
         {/* Company Information */}
         <div>
-          <a href="/#home" className="brand footer-brand">
+          <Link to="/#home" className="brand footer-brand">
             <img
               src="/haritha-logo.webp"
               alt="Haritha Consultants"
@@ -22,7 +23,7 @@ function Footer() {
             <span className="brand-text">
               Haritha Consultants
             </span>
-          </a>
+          </Link>
 
           <p>
             Professional MEP design and building performance
@@ -38,7 +39,7 @@ function Footer() {
           <ul>
             {navItems.map((item) => (
               <li key={item.label}>
-                <a href={item.href}>{item.label}</a>
+                <Link to={item.href}>{item.label}</Link>
               </li>
             ))}
           </ul>
