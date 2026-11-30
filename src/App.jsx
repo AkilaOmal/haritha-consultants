@@ -1,5 +1,8 @@
 import { useState } from 'react';
+import { Routes, Route, Link } from 'react-router-dom';
+import ServicePage from './pages/ServicePage.jsx';
 import emailjs from '@emailjs/browser';
+import Layout from './components/Layout.jsx';
 import {
   ArrowRight,
   Building2,
@@ -11,13 +14,19 @@ import {
   Leaf,
   Mail,
   MapPin,
-  Menu,
-  MoonStar,
+  Flame,
+  Layers,
+  Calculator,
+  FileCheck,
+  Droplets,
+  Zap,
+  
+  
   Phone,
   ShieldCheck,
   Sparkles,
   SunMedium,
-  X,
+  
 } from 'lucide-react';
 import './App.css';
 
@@ -36,34 +45,84 @@ const trustPoints = [
   { icon: Leaf, label: 'Sustainability-led thinking' },
 ];
 
+
 const services = [
+  {
+    icon: Building2,
+    title: 'MEP Design',
+    description:
+      'Mechanical, electrical and public health design for building projects.',
+    href: '/services/mep-design',
+  },
+  {
+    icon: Flame,
+    title: 'Underfloor Heating Design',
+    description:
+      'Efficient heating system design and room-by-room heat loss calculations.',
+    href: '/services/underfloor-heating-design',
+  },
+  {
+    icon: Layers,
+    title: 'BIM Modelling and CAD Drafting',
+    description:
+      'Professional BIM modelling, clash detection and CAD drawing services.',
+    href: '/services/bim-modelling-cad-drafting',
+  },
+  {
+    icon: Calculator,
+    title: 'Mechanical Estimating and BoQ',
+    description:
+      'Mechanical cost estimation, quantity take-offs and bills of quantities.',
+    href: '/services/mechanical-estimating-boq',
+  },
   {
     icon: Gauge,
     title: 'SAP Calculations',
     description:
-      'Accurate energy performance calculations and technical reporting to support compliant building design.',
-    href: 'https://haritha.co.uk/services/',
+      'Accurate energy performance calculations and technical reporting.',
+    href: '/services/sap-calculations',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'SBEM / DSM Calculations',
+    description:
+      'Energy performance and compliance calculations for non-domestic buildings.',
+    href: '/services/sbem-dsm-calculations',
+  },
+  {
+    icon: FileCheck,
+    title: 'Domestic EPC Assessments',
+    description:
+      'Energy Performance Certificates for new and existing residential buildings.',
+    href: '/services/domestic-epc',
+  },
+  {
+    icon: Droplets,
+    title: 'Part G Water Efficiency',
+    description:
+      'Water efficiency calculations to support residential building compliance.',
+    href: '/services/part-g-water-efficiency',
+  },
+  {
+    icon: Sparkles,
+    title: 'TM59 / Part O Overheating',
+    description:
+      'Thermal comfort analysis and overheating risk assessments.',
+    href: '/services/tm59-part-o-overheating',
   },
   {
     icon: SunMedium,
     title: 'Daylight / Sunlight Assessment',
     description:
-      'BRE 209-compliant daylight and sunlight reviews to help shape well-lit, comfortable projects.',
-    href: 'https://haritha.co.uk/services/',
+      'Daylight, sunlight and overshadowing assessments for building projects.',
+    href: '/services/daylight-sunlight-assessment',
   },
   {
-    icon: Sparkles,
-    title: 'TM59 / Part O Overheating Assessments',
+    icon: Zap,
+    title: 'Energy Modelling and Simulation',
     description:
-      'Thermal comfort analysis that supports overheating risk assessment and design optimisation.',
-    href: 'https://haritha.co.uk/services/',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'SBEM / DSM Calculation Services',
-    description:
-      'Building compliance calculations designed to help projects align with performance and regulatory requirements.',
-    href: 'https://haritha.co.uk/services/',
+      'Building energy modelling to support efficient and sustainable design.',
+    href: '/services/energy-modelling-simulation',
   },
 ];
 
@@ -170,9 +229,8 @@ const initialForm = {
   message: '',
 };
 
-function App() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [theme, setTheme] = useState('light');
+function HomePage() {
+  
   const [formData, setFormData] = useState(initialForm);
   const [status, setStatus] = useState({ type: 'idle', message: '' });
 
@@ -225,48 +283,8 @@ function App() {
   };
 
   return (
-    <div className={`page-shell ${theme}`}>
-      <header className="topbar">
-        <div className="container nav-bar">
-          <a href="#home" className="brand" aria-label="Haritha Consultants home">
-            <img className="brand-logo" src="/haritha-logo.png" alt="" />
-            <span className="brand-text">Haritha Consultants</span>
-          </a>
-
-          <nav className={`nav ${menuOpen ? 'open' : ''}`} aria-label="Main navigation">
-            {navItems.map((item) => (
-              <a key={item.label} href={item.href} onClick={() => setMenuOpen(false)}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-
-          <div className="nav-actions">
-            <button
-              type="button"
-              className="theme-toggle"
-              aria-label={theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
-              onClick={() => setTheme((currentTheme) => (currentTheme === 'light' ? 'dark' : 'light'))}
-            >
-              {theme === 'light' ? <MoonStar size={18} /> : <SunMedium size={18} />}
-              <span>{theme === 'light' ? 'Dark' : 'Light'}</span>
-            </button>
-
-            <a className="primary-btn nav-cta" href="#contact">
-              Request a Quote
-            </a>
-          </div>
-
-          <button
-            type="button"
-            className="menu-toggle"
-            aria-label="Toggle navigation"
-            onClick={() => setMenuOpen((open) => !open)}
-          >
-            {menuOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
-        </div>
-      </header>
+    
+      
 
       <main>
         <section className="hero section" id="home">
@@ -356,9 +374,9 @@ function App() {
                 </li>
               </ul>
 
-              <a href="#contact" className="secondary-btn">
+              <Link to="/#contact" className="secondary-btn">
                 Learn More About Us
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -615,49 +633,22 @@ function App() {
         </section>
       </main>
 
-      <footer className="site-footer">
-        <div className="container footer-grid">
-          <div>
-            <a href="#home" className="brand footer-brand">
-              <img className="brand-logo" src="/haritha-logo.png" alt="" />
-              <span className="brand-text">Haritha Consultants</span>
-            </a>
-            <p>
-              Professional MEP design and building performance consultancy for commercial,
-              residential, and sustainable projects.
-            </p>
-          </div>
+     
+    
+  );
+}
 
-          <div>
-            <h3>Quick links</h3>
-            <ul>
-              {navItems.map((item) => (
-                <li key={item.label}>
-                  <a href={item.href}>{item.label}</a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <h3>Contact</h3>
-            <ul>
-              <li>
-                <a href="mailto:info@haritha.co.uk">info@haritha.co.uk</a>
-              </li>
-              <li>
-                <a href="tel:+447402942751">+44 7402 947251</a>
-              </li>
-              <li>London, UK</li>
-            </ul>
-          </div>
-        </div>
-        <div className="container footer-bottom">
-          <span>© 2026 Haritha Consultants</span>
-          <span>Designed for engineering excellence</span>
-        </div>
-      </footer>
-    </div>
+function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<HomePage />} />
+        <Route
+          path="/services/:slug"
+          element={<ServicePage />}
+        />
+      </Route>
+    </Routes>
   );
 }
 
