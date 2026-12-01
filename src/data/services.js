@@ -6,7 +6,11 @@ export const services = [
 
   description:
     'Mechanical, electrical and public health design for new build, refurbishment and fit-out.',
+  image: 
+    '/services/mep-design.webp',
 
+  imageAlt: 
+    'Mechanical and electrical building services systems',
   overview:
     'Haritha Consultants provides MEP design solutions that support efficient, sustainable and functional buildings. Our approach focuses on coordinating mechanical, electrical and public health systems to meet project requirements.',
 

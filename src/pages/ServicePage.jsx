@@ -51,13 +51,30 @@ function ServicePage() {
 
       {/* Service Overview */}
      {/* Service Overview */}
+{/* Service Overview */}
 <section className="section service-overview">
-  <div className="container">
-    <span className="eyebrow dark">Our Expertise</span>
+  <div className="container overview-grid">
 
-    <h2>Service Overview</h2>
+    <div className="overview-content">
+      <span className="eyebrow dark">
+        Our Expertise
+      </span>
 
-    <p>{service.overview || service.description}</p>
+      <h2>Service Overview</h2>
+
+      <p>{service.overview || service.description}</p>
+    </div>
+
+    {service.image && (
+      <div className="overview-image">
+        <img
+          src={service.image}
+          alt={service.imageAlt || service.title}
+          loading="lazy"
+        />
+      </div>
+    )}
+
   </div>
 </section>
 
