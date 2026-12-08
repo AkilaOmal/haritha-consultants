@@ -35,7 +35,6 @@ const navItems = [
   { label: 'Services', href: '#services' },
   { label: 'Projects', href: '#projects' },
   { label: 'About', href: '#about' },
-  { label: 'Insights', href: '#blog' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -194,33 +193,6 @@ const reasons = [
   },
 ];
 
-const blogPosts = [
-  {
-    image:
-      'https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80',
-    title: 'Designing Net Zero Buildings',
-    excerpt:
-      'Exploring the essentials of net zero building design, sustainable materials, and efficient strategies.',
-    href: 'https://haritha.co.uk/blog/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80',
-    title: 'Understanding Carbon Footprint',
-    excerpt:
-      'A practical guide to key carbon sources, emissions impacts, and opportunities for reduction.',
-    href: 'https://haritha.co.uk/blog/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80',
-    title: 'The Future Unfolded: Digital Twins in MEP Design',
-    excerpt:
-      'How digital twin technology is transforming the way buildings are designed, managed, and maintained.',
-    href: 'https://haritha.co.uk/blog/',
-  },
-];
-
 const initialForm = {
   name: '',
   email: '',
@@ -331,7 +303,7 @@ function HomePage() {
               </div>
               <div className="floating-panel panel-bottom">
                 <span className="panel-label">International presence</span>
-                <strong>UK • Sri Lanka • Singapore</strong>
+                <strong>UK • Sri Lanka </strong>
               </div>
             </div>
           </div>
@@ -351,8 +323,8 @@ function HomePage() {
               <h2>Trusted partner in delivering MEP design solutions</h2>
               <p>
                 Haritha Consultants Limited stands as a distinguished MEP design firm in the
-                vibrant heart of London, UK. With strategically located offices in Sri Lanka and
-                Singapore, we bring our expertise to a global clientele.
+                vibrant heart of London, UK. With strategically located offices in Sri Lanka
+                , we bring our expertise to a global clientele.
               </p>
               <p>
                 Innovation, sustainability, and client-centric focus are the pillars of our
@@ -467,36 +439,6 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="section blog" id="blog">
-          <div className="container">
-            <div className="section-heading split-heading">
-              <div>
-                <span className="eyebrow dark">Insights</span>
-                <h2>Expert perspectives for better building performance</h2>
-              </div>
-              <a href="https://haritha.co.uk/blog/" className="text-link">
-                Read all articles <ArrowRight size={16} />
-              </a>
-            </div>
-
-            <div className="blog-grid">
-              {blogPosts.map(({ image, title, excerpt, href }) => (
-                <article key={title} className="blog-card">
-                  <img src={image} alt={title} />
-                  <div className="blog-content">
-                    <span className="tag">Insights</span>
-                    <h3>{title}</h3>
-                    <p>{excerpt}</p>
-                    <a href={href}>
-                      Read Article <ArrowRight size={15} />
-                    </a>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
         <section className="section contact-section" id="contact">
           <div className="container contact-grid">
             <div className="contact-copy">
@@ -536,16 +478,7 @@ function HomePage() {
                     Sri Lanka
                   </p>
                 </div>
-                <div>
-                  <h3>Singapore</h3>
-                  <p>
-                    Haritha Consultants Pte. Ltd
-                    <br />
-                    151, Chin Swee Road, #02-24 Manhattan House,
-                    <br />
-                    Singapore
-                  </p>
-                </div>
+                
               </div>
             </div>
 
