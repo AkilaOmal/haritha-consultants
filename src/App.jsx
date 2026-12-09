@@ -149,20 +149,6 @@ const projects = [
   },
   {
     image:
-      'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80',
-    title: 'Manual J S D and Manual N Design Calculation',
-    category: 'Load Calculation',
-    href: 'https://haritha.co.uk/portfolio-new/manual-j/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',
-    title: 'Florida 2023 R405 Energy Compliance: ResCheck and ComCheck Analysis',
-    category: 'Energy Compliance',
-    href: 'https://haritha.co.uk/portfolio-new/florida/',
-  },
-  {
-    image:
       'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',
     title: 'Assessment of Daylight and Sunlight Compliance with BRE 209 Guidelines and Impact Evaluation',
     category: 'Daylight Analysis',
@@ -303,7 +289,15 @@ function HomePage() {
               </div>
               <div className="floating-panel panel-bottom">
                 <span className="panel-label">International presence</span>
-                <strong>UK • Sri Lanka </strong>
+                <strong>UK • Sri Lanka</strong>
+                <a
+                  className="panel-link"
+                  href="https://www.haritha.lk/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Overseas Office: Sri Lanka
+                </a>
               </div>
             </div>
           </div>
