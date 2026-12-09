@@ -289,7 +289,15 @@ function HomePage() {
               </div>
               <div className="floating-panel panel-bottom">
                 <span className="panel-label">International presence</span>
-                <strong>UK • Sri Lanka </strong>
+                <strong>UK • Sri Lanka</strong>
+                <a
+                  className="panel-link"
+                  href="https://www.haritha.lk/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Overseas Office: Sri Lanka
+                </a>
               </div>
             </div>
           </div>

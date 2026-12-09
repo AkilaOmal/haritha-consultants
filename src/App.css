@@ -499,6 +499,20 @@
   margin-bottom: 0.4rem;
 }
 
+.panel-link {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.panel-link:hover,
+.panel-link:focus-visible {
+  text-decoration: underline;
+}
+
 .intro {
   background: var(--white);
 }
