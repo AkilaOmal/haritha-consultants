@@ -423,12 +423,24 @@
 }
 
 .trust-item {
-  display: inline-flex;
-  align-items: center;
+  display: flex;
+  align-items: flex-start;
   gap: 10px;
-  min-width: 180px;
+  flex: 1 1 180px;
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.trust-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1.35;
+}
+
+.trust-copy strong {
+  color: var(--ink);
+  font-size: 1rem;
 }
 
 .icon-wrap,
