@@ -1,0 +1,127 @@
+.building-systems {
+  padding: 64px 0;
+  background: linear-gradient(115deg, #edf4ff 0, #f8fbff 55%, #fff 100%);
+}
+
+.building-systems-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(320px, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.building-systems-copy {
+  max-width: 520px;
+}
+
+.building-systems-copy h2 {
+  margin: 12px 0 16px;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+}
+
+.building-systems-copy p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.building-system-figure {
+  margin: 0;
+}
+
+.building-system-frame {
+  --ink: #101c2c;
+  --far: #c3d7f4;
+  --soil: #bccbe0;
+  --cut: #16263d;
+  --room: #fff;
+  --wet: #eef4fc;
+  --shaft: #dfe8f5;
+  --glass: #9ccaff;
+  --vent: #246bfd;
+  --vent2: #8db4ff;
+  --heat: #d93a24;
+  --heat2: #f09a8d;
+  --power: #e59a00;
+  --water: #078d99;
+  --drain: #76563a;
+  --fig: #7489a5;
+  --sun: #ffc83d;
+  --leaf: #4fae7c;
+  --leaf2: #2f8c5f;
+  --card: #fff;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #dfeafa;
+  box-shadow: 0 24px 60px rgba(16, 28, 44, 0.16);
+}
+
+.building-system-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.building-system-frame .hc-flow {
+  stroke-dasharray: 4 9;
+  animation: hc-flow 1.4s linear infinite;
+}
+
+@keyframes hc-flow {
+  to { stroke-dashoffset: -13; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .building-system-frame .hc-flow { animation: none; }
+}
+
+.building-system-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.building-system-key li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.key-swatch {
+  width: 18px;
+  height: 5px;
+  border-radius: 999px;
+  background: #246bfd;
+}
+
+.key-swatch.heating {
+  background: linear-gradient(90deg, #d93a24 60%, #f09a8d 60%);
+}
+
+.key-swatch.water {
+  background: #078d99;
+}
+
+.key-swatch.power {
+  background: #e59a00;
+}
+
+.key-swatch.drainage {
+  background: #76563a;
+}
+
+@media (max-width: 900px) {
+  .building-systems-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .building-systems-copy {
+    max-width: none;
+  }
+}

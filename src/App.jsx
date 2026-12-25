@@ -3,6 +3,7 @@ import { Routes, Route, Link } from 'react-router-dom';
 import ServicePage from './pages/ServicePage.jsx';
 import emailjs from '@emailjs/browser';
 import Layout from './components/Layout.jsx';
+import BuildingSystems from './components/BuildingSystems.jsx';
 import {
   ArrowRight,
   Building2,
@@ -39,9 +40,21 @@ const navItems = [
 ];
 
 const trustPoints = [
-  { icon: Globe2, label: 'Global project experience' },
-  { icon: Building2, label: 'MEP design expertise' },
-  { icon: Leaf, label: 'Sustainability-led thinking' },
+  {
+    icon: HardHat,
+    title: 'RIBA Stages 1 to 5',
+    description: 'Design support from project brief to construction',
+  },
+  {
+    icon: FileCheck,
+    title: 'Building Regulations',
+    description: 'Design to comply with Part F (ventilation), Part L (energy efficiency) and Part O (overheating)',
+  },
+  {
+    icon: Gauge,
+    title: 'Building performance',
+    description: 'Energy, overheating and daylight assessments',
+  },
 ];
 
 
@@ -248,29 +261,31 @@ function HomePage() {
         <section className="hero section" id="home">
           <div className="container hero-grid">
             <div className="hero-copy">
-              {/* <span className="eyebrow">MEP Design • Energy • BIM</span> */}
-              <h1>Engineering Better Buildings. Designing a Sustainable Future.</h1>
+              <span className="eyebrow">MEP Design and Building Performance Consultants in London</span>
+              <h1>MEP design for efficient, comfortable and compliant buildings</h1>
               <p className="lead">
-                Haritha Consultants delivers professional MEP design and building performance
-                solutions for clients across the UK, Europe, and international markets.
+                Haritha Consultants designs the mechanical, electrical and public health (MEP)
+                systems that buildings depend on: heating, cooling, ventilation, power, lighting,
+                water and drainage. We work with architects, developers and lead consultants in
+                the UK, Europe and other international markets.
               </p>
 
               <div className="hero-actions">
                 <a href="#contact" className="primary-btn">
                   Discuss Your Project <ArrowRight size={18} />
                 </a>
-                <a href="#projects" className="secondary-btn">
-                  Explore Our Projects
-                </a>
               </div>
 
               <div className="trust-strip">
-                {trustPoints.map(({ icon: Icon, label }) => (
-                  <div key={label} className="trust-item">
+                {trustPoints.map(({ icon: Icon, title, description }) => (
+                  <div key={title} className="trust-item">
                     <span className="icon-wrap">
                       <Icon size={18} />
                     </span>
-                    <span>{label}</span>
+                    <span className="trust-copy">
+                      <strong>{title}</strong>
+                      <span>{description}</span>
+                    </span>
                   </div>
                 ))}
               </div>
@@ -279,8 +294,8 @@ function HomePage() {
             <div className="hero-visual" aria-label="Haritha building design visual">
               <div className="visual-card main-card">
                 <img
-                  src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80"
-                  alt="Modern engineering consultancy office and architecture"
+                  src="/haritha-project-hero.png"
+                  alt="Haritha coastal high-rise development project"
                 />
               </div>
               <div className="floating-panel panel-top">
@@ -302,6 +317,8 @@ function HomePage() {
             </div>
           </div>
         </section>
+
+        <BuildingSystems />
 
         <section className="section intro" id="about">
           <div className="container intro-grid">
