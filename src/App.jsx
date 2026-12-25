@@ -3,7 +3,6 @@ import { Routes, Route, Link } from 'react-router-dom';
 import ServicePage from './pages/ServicePage.jsx';
 import emailjs from '@emailjs/browser';
 import Layout from './components/Layout.jsx';
-import BuildingSystems from './components/BuildingSystems.jsx';
 import {
   ArrowRight,
   Building2,
@@ -253,8 +252,6 @@ function HomePage() {
             </div>
           </div>
         </section>
-
-        <BuildingSystems />
 
         <section className="section intro" id="about">
           <div className="container intro-grid">
