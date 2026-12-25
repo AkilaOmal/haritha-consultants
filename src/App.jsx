@@ -34,7 +34,7 @@ import './App.css';
 const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'Services', href: '#services' },
-  { label: 'Projects', href: '#projects' },
+  { label: 'Expertise', href: '#expertise' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -116,37 +116,6 @@ const services = [
     description:
       'Building energy modelling to support efficient and sustainable design.',
     href: '/services/energy-modelling-simulation',
-  },
-];
-
-const projects = [
-  {
-    image:
-      'https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80',
-    title: 'MEP Design, Energy Simulation & BIM/CAD Modeling',
-    category: 'MEP Design',
-    href: 'https://haritha.co.uk/portfolio-new/mep-design/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
-    title: 'Part O Compliance and TM59 Overheating Analysis',
-    category: 'Thermal Comfort',
-    href: 'https://haritha.co.uk/portfolio-new/over-heating/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80',
-    title: 'Radiant Heating and Snow Melting System Design',
-    category: 'System Design',
-    href: 'https://haritha.co.uk/portfolio-new/radiant-heating/',
-  },
-  {
-    image:
-      'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80',
-    title: 'Assessment of Daylight and Sunlight Compliance with BRE 209 Guidelines and Impact Evaluation',
-    category: 'Daylight Analysis',
-    href: 'https://haritha.co.uk/portfolio-new/day-light/',
   },
 ];
 
@@ -355,29 +324,28 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="section projects" id="projects">
+        <section className="section expertise" id="expertise">
           <div className="container">
-            <div className="section-heading split-heading">
-              <div>
-                <span className="eyebrow dark">Selected work</span>
-                <h2>Portfolio of engineering and building performance projects</h2>
-              </div>
-              <a href="https://haritha.co.uk/portfolio-new/" className="text-link">
-                View all projects <ArrowRight size={16} />
-              </a>
+            <div className="section-heading center-heading">
+              <span className="eyebrow dark">Our expertise</span>
+              <h2>Technical capabilities across building services and performance</h2>
+              <p className="expertise-intro">
+                Our work is often delivered alongside lead consultants and project teams.
+                Because many engagements are confidential, this website focuses on the
+                services and technical expertise we provide.
+              </p>
             </div>
-
-            <div className="project-grid">
-              {projects.map(({ title, category, image, href }) => (
-                <article key={title} className="project-card">
-                  <img src={image} alt={title} />
-                  <div className="project-meta">
-                    <span>{category}</span>
-                    <h3>{title}</h3>
-                    <a href={href}>
-                      View Project <ArrowRight size={15} />
-                    </a>
-                  </div>
+            <div className="expertise-grid">
+              {[
+                ['MEP design', 'Coordinated mechanical, electrical and public-health design for buildings.'],
+                ['Building performance', 'Energy, overheating, daylight and sunlight assessments.'],
+                ['BIM and CAD', 'Technical modelling and coordinated drawing support.'],
+                ['Compliance', 'Design support for relevant Building Regulations and project requirements.'],
+              ].map(([title, description]) => (
+                <article key={title} className="expertise-card">
+                  <CheckCircle2 size={22} />
+                  <h3>{title}</h3>
+                  <p>{description}</p>
                 </article>
               ))}
             </div>
