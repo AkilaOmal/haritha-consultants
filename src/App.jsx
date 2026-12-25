@@ -38,6 +38,24 @@ const navItems = [
   { label: 'Contact', href: '#contact' },
 ];
 
+const heroCapabilities = [
+  {
+    icon: HardHat,
+    title: 'RIBA Stages 1 to 5',
+    description: 'Design support from project brief to construction',
+  },
+  {
+    icon: FileCheck,
+    title: 'Building Regulations',
+    description: 'Design to comply with Part F (ventilation), Part L (energy efficiency) and Part O (overheating)',
+  },
+  {
+    icon: Gauge,
+    title: 'Building performance',
+    description: 'Energy, overheating and daylight assessments',
+  },
+];
+
 const services = [
   {
     icon: Building2,
@@ -250,6 +268,17 @@ function HomePage() {
                 </a>
               </div>
             </div>
+          </div>
+          <div className="container hero-capabilities">
+            {heroCapabilities.map(({ icon: Icon, title, description }) => (
+              <div key={title} className="hero-capability">
+                <span className="icon-wrap"><Icon size={18} /></span>
+                <span className="hero-capability-copy">
+                  <strong>{title}</strong>
+                  <span>{description}</span>
+                </span>
+              </div>
+            ))}
           </div>
         </section>
 

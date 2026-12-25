@@ -367,6 +367,41 @@
   align-items: center;
 }
 
+.hero-capabilities {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 54px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(16, 28, 44, 0.12);
+}
+
+.hero-capability {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.hero-capability-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-capability-copy strong {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+@media (max-width: 900px) {
+  .hero-capabilities {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
