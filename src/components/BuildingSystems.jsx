@@ -53,6 +53,11 @@ export default function BuildingSystems() {
             Our team coordinates ventilation, heating and cooling, power and lighting,
             water and drainage across every part of the building.
           </p>
+          <div className="building-system-offices">
+            <span>Our offices</span>
+            <strong>London, UK</strong>
+            <strong>Sri Lanka</strong>
+          </div>
         </div>
 
         <figure className="building-system-figure">
@@ -67,6 +72,31 @@ export default function BuildingSystems() {
             </ul>
           </figcaption>
         </figure>
+        <ul className="building-system-points">
+          <li>
+            <div className="building-system-tiles riba" aria-hidden="true">
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            </div>
+            <strong>RIBA Stages 1 to 5</strong>
+            <p>Design support from project brief to construction</p>
+          </li>
+          <li>
+            <div className="building-system-tiles" aria-hidden="true">
+              <span>F</span><span>L</span><span>O</span>
+            </div>
+            <strong>Building Regulations</strong>
+            <p>Design to comply with Part F (ventilation), Part L (energy efficiency) and Part O (overheating)</p>
+          </li>
+          <li>
+            <div className="building-system-tiles performance" aria-hidden="true">
+              <span aria-hidden="true">ϟ</span>
+              <span aria-hidden="true">♨</span>
+              <span aria-hidden="true">☼</span>
+            </div>
+            <strong>Building performance</strong>
+            <p>Energy, overheating and daylight assessments</p>
+          </li>
+        </ul>
       </div>
     </section>
   );

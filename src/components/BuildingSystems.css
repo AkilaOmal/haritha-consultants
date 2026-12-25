@@ -76,11 +76,13 @@
 }
 
 .building-system-key {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
   margin: 18px 0 0;
-  padding: 0;
+  padding: 20px 24px;
+  border: 1px solid #d3deed;
+  border-radius: 18px;
   list-style: none;
   color: var(--muted);
   font-size: 0.85rem;
@@ -116,6 +118,105 @@
   background: #76563a;
 }
 
+.building-system-offices {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: min(100%, 360px);
+  margin-top: 32px;
+  padding: 20px 24px;
+  border: 1px solid #d3deed;
+  border-radius: 18px;
+  background: #fff;
+  line-height: 1.35;
+}
+
+.building-system-offices span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.building-system-offices strong {
+  font-size: 1.25rem;
+}
+
+.building-system-points {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin: 8px 0 0;
+  padding: 32px 0 0;
+  border-top: 1px solid #d3deed;
+  list-style: none;
+}
+
+.building-system-points li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.building-system-points strong {
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.building-system-points p {
+  margin: 0;
+}
+
+.building-system-tiles {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 5px;
+  color: #246bfd;
+  font-weight: 700;
+}
+
+.building-system-tiles span {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #246bfd;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.95rem;
+}
+
+.building-system-tiles.riba {
+  gap: 0;
+}
+
+.building-system-tiles.riba span {
+  border-radius: 0;
+}
+
+.building-system-tiles.riba span + span {
+  border-left: 0;
+}
+
+.building-system-tiles.riba span:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.building-system-tiles.riba span:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.building-system-tiles.performance {
+  gap: 8px;
+}
+
+.building-system-tiles.performance span {
+  border-radius: 10px;
+  font-size: 1.25rem;
+}
+
 @media (max-width: 900px) {
   .building-systems-grid {
     grid-template-columns: 1fr;
@@ -123,5 +224,29 @@
 
   .building-systems-copy {
     max-width: none;
+  }
+
+  .building-system-key {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .building-system-points {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .building-systems {
+    padding: 48px 0;
+  }
+
+  .building-system-key {
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .building-system-offices {
+    padding: 18px;
   }
 }

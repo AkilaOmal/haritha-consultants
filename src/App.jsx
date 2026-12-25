@@ -39,25 +39,6 @@ const navItems = [
   { label: 'Contact', href: '#contact' },
 ];
 
-const trustPoints = [
-  {
-    icon: HardHat,
-    title: 'RIBA Stages 1 to 5',
-    description: 'Design support from project brief to construction',
-  },
-  {
-    icon: FileCheck,
-    title: 'Building Regulations',
-    description: 'Design to comply with Part F (ventilation), Part L (energy efficiency) and Part O (overheating)',
-  },
-  {
-    icon: Gauge,
-    title: 'Building performance',
-    description: 'Energy, overheating and daylight assessments',
-  },
-];
-
-
 const services = [
   {
     icon: Building2,
@@ -274,20 +255,6 @@ function HomePage() {
                 <a href="#contact" className="primary-btn">
                   Discuss Your Project <ArrowRight size={18} />
                 </a>
-              </div>
-
-              <div className="trust-strip">
-                {trustPoints.map(({ icon: Icon, title, description }) => (
-                  <div key={title} className="trust-item">
-                    <span className="icon-wrap">
-                      <Icon size={18} />
-                    </span>
-                    <span className="trust-copy">
-                      <strong>{title}</strong>
-                      <span>{description}</span>
-                    </span>
-                  </div>
-                ))}
               </div>
             </div>
 
