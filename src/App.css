@@ -370,9 +370,9 @@
 .hero-capabilities {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 36px;
-  margin-top: 54px;
-  padding-top: 28px;
+  gap: 32px;
+  margin-top: 48px;
+  padding-top: 24px;
   border-top: 1px solid rgba(16, 28, 44, 0.12);
 }
 
@@ -575,8 +575,10 @@
   width: 100%;
   display: block;
   border-radius: 30px;
-  min-height: 560px;
-  object-fit: cover;
+  min-height: 480px;
+  max-height: 620px;
+  object-fit: contain;
+  background: #f8fafc;
   box-shadow: 0 26px 52px rgba(16, 28, 44, 0.12);
 }
 
@@ -589,6 +591,41 @@
   font-size: clamp(2rem, 4vw, 3.2rem);
   letter-spacing: -0.06em;
   line-height: 1.04;
+}
+
+.about-feature-list {
+  gap: 0;
+  margin-top: 28px;
+}
+
+.about-feature-list li {
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(16, 28, 44, 0.12);
+}
+
+.about-feature-list li > span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.about-feature-list strong {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.about-feature-list small {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.about-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 28px;
 }
 
 .intro-copy p,
