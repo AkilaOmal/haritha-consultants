@@ -286,42 +286,53 @@ function HomePage() {
           <div className="container intro-grid">
             <div className="intro-media">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
-                alt="Engineering professionals reviewing project plans"
+                src="/mep-about-drawing.jpeg"
+                alt="MEP plant-room and services drawing"
               />
             </div>
 
             <div className="intro-copy">
               <span className="eyebrow dark">About Haritha Consultants</span>
-              <h2>Trusted partner in delivering MEP design solutions</h2>
+              <h2>An MEP consultancy that joins your design team</h2>
               <p>
-                Haritha Consultants Limited stands as a distinguished MEP design firm in the
-                vibrant heart of London, UK. With strategically located offices in Sri Lanka
-                , we bring our expertise to a global clientele.
+                Haritha Consultants Limited is a building services engineering consultancy
+                based in Sutton, South London, with an office in Sri Lanka. We design
+                mechanical, electrical and public health (MEP) systems for residential,
+                commercial and industrial buildings.
               </p>
               <p>
-                Innovation, sustainability, and client-centric focus are the pillars of our
-                identity, creating a practical approach to building performance and design.
+                You can appoint us directly or bring us into a larger team as a sub-consultant
+                when a project needs specialist knowledge or more design capacity.
               </p>
 
-              <ul className="check-list">
+              <ul className="check-list about-feature-list">
                 <li>
                   <CheckCircle2 size={18} />
-                  <span>MEP design consultancy expertise</span>
+                  <span>
+                    <strong>Full design or a single service</strong>
+                    <small>A complete MEP design, or one SAP, overheating or daylight assessment.</small>
+                  </span>
                 </li>
                 <li>
                   <CheckCircle2 size={18} />
-                  <span>Commitment to innovation and sustainable outcomes</span>
+                  <span>
+                    <strong>Coordinated with architecture and structure</strong>
+                    <small>Plant rooms, risers and ceiling voids agreed early with the design team.</small>
+                  </span>
                 </li>
                 <li>
                   <CheckCircle2 size={18} />
-                  <span>Client-focused delivery with international experience</span>
+                  <span>
+                    <strong>Client confidentiality</strong>
+                    <small>Much of our work cannot be published. Ask us, and we will share what we can.</small>
+                  </span>
                 </li>
               </ul>
 
-              <Link to="/#contact" className="secondary-btn">
-                Learn More About Us
-              </Link>
+              <div className="about-actions">
+                <Link to="/#contact" className="secondary-btn">About Our Consultancy</Link>
+                <Link to="/#services" className="text-link">View our MEP design services</Link>
+              </div>
             </div>
           </div>
         </section>
