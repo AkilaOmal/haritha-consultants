@@ -439,8 +439,9 @@
 .lead {
   max-width: 600px;
   color: var(--muted);
-  font-size: 1.1rem;
-  line-height: 1.7;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
 }
 
 .hero-actions {
@@ -639,7 +640,17 @@
 .contact-item span,
 .office-blocks p {
   color: var(--muted);
-  line-height: 1.7;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.expertise-card p,
+.projects-disclaimer,
+.expertise-intro {
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
 }
 
 .check-list {

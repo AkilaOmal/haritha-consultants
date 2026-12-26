@@ -34,8 +34,9 @@
 
 .service-hero p {
   max-width: 700px;
-  font-size: 18px;
-  line-height: 1.8;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
   color: #dce6ef;
 }
 
@@ -62,13 +63,21 @@
   }
 
   .service-hero p {
-    font-size: 16px;
+    font-size: 1rem;
   }
 }
 .service-overview p {
   max-width: 850px;
-  font-size: 17px;
-  line-height: 1.8;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.service-page p,
+.offering-card p {
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
 }
 
 .service-page h2 {
