@@ -337,26 +337,87 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="section services" id="services">
-          <div className="container">
-            <div className="section-heading">
-              <span className="eyebrow dark">What we do</span>
-              <h2>Specialist engineering consultancy services</h2>
-            </div>
-
-            <div className="service-grid">
-              {services.map(({ icon: Icon, title, description, href }) => (
-                <article key={title} className="service-card">
-                  <div className="service-icon">
-                    <Icon size={24} />
-                  </div>
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                  <a href={href}>
-                    Learn More <ArrowRight size={15} />
-                  </a>
+        <section className="hs" id="services" aria-labelledby="services-title">
+          <div className="hs-wrap">
+            <p className="hs-lead">What we do</p>
+            <h2 id="services-title">MEP design, compliance and building performance services</h2>
+            <p className="hs-intro">
+              Appoint us for a complete design or a single calculation, at any point from RIBA Stage 1 to Stage 5.
+            </p>
+            <div className="hs-table">
+              <div className="hs-group">
+                <h3>Design</h3>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4ZM4 4l16 16M20 4 4 20" /></svg>
+                  </span>
+                  <div><h4><a href="/services/mep-design/">MEP design</a></h4><p>Mechanical, electrical and public health design, including ventilation to Part F.</p></div>
                 </article>
-              ))}
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M3 5h15a2.500 2.500 0 0 1 0 5H6a2.500 2.500 0 0 0 0 5h15M3 19.500h18" /></svg>
+                  </span>
+                  <div><h4><a href="/services/underfloor-heating-design/">Underfloor heating design</a></h4><p>Room-by-room heat loss calculations, pipe layouts and heating zones.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h11v11H4ZM9 9h11v11H9Z" /></svg>
+                  </span>
+                  <div><h4><a href="/services/bim-modelling-cad-drafting/">BIM modelling and CAD drafting</a></h4><p>Coordinated 3D models, clash detection and technical drawings.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4ZM4 9h16M4 14.500h16M14.500 4v16" /></svg>
+                  </span>
+                  <div><h4><a href="/services/mechanical-estimating-boq/">Mechanical estimating and BoQ</a></h4><p>Quantity take-offs, cost estimates and bills of quantities.</p></div>
+                </article>
+              </div>
+
+              <div className="hs-group">
+                <h3>Building Regulations compliance</h3>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">L</span>
+                  <div><h4><a href="/services/sap-calculations/">SAP calculations</a></h4><p>Part L energy calculations for new homes.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">L</span>
+                  <div><h4><a href="/services/sbem-dsm-calculations/">SBEM and DSM calculations</a></h4><p>Part L energy calculations for <span className="hs-nb">non-domestic</span> buildings.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">O</span>
+                  <div><h4><a href="/services/part-o-overheating-assessment/">TM59 overheating assessments</a></h4><p>Part O dynamic thermal modelling for new homes, to CIBSE TM59.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">G</span>
+                  <div><h4><a href="/services/part-g-water-efficiency/">Water efficiency calculations</a></h4><p>Part G water use calculations for new homes.</p></div>
+                </article>
+              </div>
+
+              <div className="hs-group">
+                <h3>Building performance</h3>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3M5.300 5.300l2 2M16.700 16.700l2 2M18.700 5.300l-2 2M7.300 16.700l-2 2" /></svg>
+                  </span>
+                  <div><h4><a href="/services/daylight-sunlight-assessment/">Daylight and sunlight assessments</a></h4><p>Daylight, sunlight and overshadowing studies to BRE guidance (BR 209).</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M3.500 3.500v17h17M6.500 15.500c3 0 3-8 6-8s3 5 7.500 5" /></svg>
+                  </span>
+                  <div><h4><a href="/services/energy-modelling-simulation/">Energy modelling and simulation</a></h4><p>Heating, cooling and lighting demand tested while the design can still change.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4 4.500h7M4 9.500h10M4 14.500h13M4 19.500h16" /></svg>
+                  </span>
+                  <div><h4><a href="/services/domestic-epc-assessment/">Domestic EPC assessments</a></h4><p>Energy Performance Certificates for new and existing homes.</p></div>
+                </article>
+                <div className="hs-help">
+                  <p><strong>Not sure which you need?</strong> Send us your drawings and we will advise.</p>
+                  <a href="/#contact">Discuss Your Project</a>
+                </div>
+              </div>
             </div>
           </div>
         </section>

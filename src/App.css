@@ -815,6 +815,221 @@
   background: #f5f7fa;
 }
 
+.hs {
+  --hs-ink: #101c2c;
+  --hs-soft: #45556b;
+  --hs-rule: #d3deed;
+  --hs-accent: #246bfd;
+  --hs-link: #1a56db;
+  --hs-card: #fff;
+  --hs-page: #f2f6fc;
+  --hs-help: #e8f0fe;
+  container-type: inline-size;
+  background: var(--hs-page);
+  color: var(--hs-ink);
+  font-family: "Segoe UI", "Open Sans", system-ui, sans-serif;
+}
+
+.page-shell.dark .hs {
+  --hs-ink: #f1f5fb;
+  --hs-soft: #b4c2d6;
+  --hs-rule: #2a3d5a;
+  --hs-link: #8db4ff;
+  --hs-card: #14243c;
+  --hs-page: #0d1a2e;
+  --hs-help: #1b3152;
+}
+
+.hs * {
+  box-sizing: border-box;
+}
+
+.hs-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+
+.hs-lead {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--hs-link);
+}
+
+.hs h2 {
+  margin: 14px 0;
+  max-width: 18em;
+  font-size: clamp(29px, 3.4cqi, 42px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  color: inherit;
+}
+
+.hs-intro {
+  margin: 0 0 36px;
+  max-width: 86ch;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--hs-soft);
+  text-wrap: pretty;
+}
+
+.hs-table {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(5, auto);
+  border: 1px solid var(--hs-rule);
+  border-radius: 8px;
+  background: var(--hs-card);
+  overflow: hidden;
+}
+
+.hs-group {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+}
+
+.hs-group + .hs-group {
+  border-left: 1px solid var(--hs-rule);
+}
+
+.hs h3 {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: inherit;
+  border-bottom: 2px solid var(--hs-accent);
+}
+
+.hs article {
+  position: relative;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 16px;
+  padding: 22px 24px;
+}
+
+.hs article + article,
+.hs-help {
+  border-top: 1px solid var(--hs-rule);
+}
+
+.hs article:hover {
+  background: var(--hs-page);
+}
+
+.hs-tile {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--hs-accent);
+  border-radius: 7px;
+  font-size: 17px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--hs-link);
+}
+
+.hs-tile svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hs h4 {
+  margin: 0 0 4px;
+  font-size: 16.5px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.hs h4 a {
+  color: var(--hs-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--hs-rule);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+.hs h4 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.hs article:hover h4 a {
+  color: var(--hs-link);
+  text-decoration-color: currentColor;
+}
+
+.hs article p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--hs-soft);
+  text-wrap: pretty;
+}
+
+.hs-nb {
+  white-space: nowrap;
+}
+
+.hs-help {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--hs-help);
+}
+
+.hs-help p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--hs-soft);
+}
+
+.hs-help strong {
+  display: block;
+  color: var(--hs-ink);
+}
+
+.hs-help a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #246bfd;
+  color: #fff;
+  font-size: 15.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hs-help a:hover {
+  background: #1a56db;
+}
+
+.hs a:focus-visible {
+  outline: 3px solid var(--hs-accent);
+  outline-offset: 3px;
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1182,6 +1397,35 @@
     padding: 0.8rem 0.95rem;
   }
 }
+
+@container (max-width: 960px) {
+  .hs-wrap {
+    padding: 48px 20px;
+  }
+
+  .hs-table {
+    display: block;
+  }
+
+  .hs-group {
+    display: block;
+  }
+
+  .hs-group + .hs-group {
+    border-left: 0;
+    border-top: 1px solid var(--hs-rule);
+  }
+
+  .hs h3 {
+    padding: 18px 20px;
+  }
+
+  .hs article,
+  .hs-help {
+    padding: 18px 20px;
+  }
+}
+
 section[id] {
   scroll-margin-top: 100px;
 }
