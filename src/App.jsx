@@ -33,7 +33,6 @@ import './App.css';
 const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'Services', href: '#services' },
-  { label: 'Expertise', href: '#expertise' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -418,34 +417,6 @@ function HomePage() {
                   <a href="/#contact">Discuss Your Project</a>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="section expertise" id="expertise">
-          <div className="container">
-            <div className="section-heading center-heading">
-              <span className="eyebrow dark">Our expertise</span>
-              <h2>Technical capabilities across building services and performance</h2>
-              <p className="expertise-intro">
-                Our work is often delivered alongside lead consultants and project teams.
-                Because many engagements are confidential, this website focuses on the
-                services and technical expertise we provide.
-              </p>
-            </div>
-            <div className="expertise-grid">
-              {[
-                ['MEP design', 'Coordinated mechanical, electrical and public-health design for buildings.'],
-                ['Building performance', 'Energy, overheating, daylight and sunlight assessments.'],
-                ['BIM and CAD', 'Technical modelling and coordinated drawing support.'],
-                ['Compliance', 'Design support for relevant Building Regulations and project requirements.'],
-              ].map(([title, description]) => (
-                <article key={title} className="expertise-card">
-                  <CheckCircle2 size={22} />
-                  <h3>{title}</h3>
-                  <p>{description}</p>
-                </article>
-              ))}
             </div>
           </div>
         </section>
