@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 const navItems = [
   { label: 'Home', href: '/#home' },
   { label: 'Services', href: '/#services' },
-  { label: 'Expertise', href: '/#expertise' },
   { label: 'About', href: '/#about' },
   { label: 'Insights', href: '/#blog' },
   { label: 'Contact', href: '/#contact' },
