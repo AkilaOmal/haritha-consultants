@@ -341,7 +341,7 @@ function HomePage() {
             <p className="hs-lead">What we do</p>
             <h2 id="services-title">MEP design, compliance and building performance services</h2>
             <p className="hs-intro">
-              Appoint us for a complete design or a single calculation, at any point from RIBA Stage 1 to Stage 5.
+              Appoint us for a complete design or a single report, at any point from RIBA Stage 1 to Stage 5.
             </p>
             <div className="hs-table">
               <div className="hs-group">
@@ -350,13 +350,19 @@ function HomePage() {
                   <span className="hs-tile" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4ZM4 4l16 16M20 4 4 20" /></svg>
                   </span>
-                  <div><h4><a href="/services/mep-design/">MEP design</a></h4><p>Mechanical, electrical and public health design, including ventilation to Part F.</p></div>
+                  <div><h4><a href="/services/mep-design/">MEP design</a></h4><p>Coordinated mechanical, electrical and public health design.</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M8 20V5M4.500 8.500 8 5l3.500 3.500M16 4v15M12.500 15.500 16 19l3.500-3.500" /></svg>
+                  </span>
+                  <div><h4><a href="/services/heat-loss-cooling-load-calculations/">Heat loss and cooling loads</a></h4><p>Room and building calculations for sizing plant, emitters and ductwork.</p></div>
                 </article>
                 <article>
                   <span className="hs-tile" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M3 5h15a2.500 2.500 0 0 1 0 5H6a2.500 2.500 0 0 0 0 5h15M3 19.500h18" /></svg>
                   </span>
-                  <div><h4><a href="/services/underfloor-heating-design/">Underfloor heating design</a></h4><p>Room-by-room heat loss calculations, pipe layouts and heating zones.</p></div>
+                  <div><h4><a href="/services/underfloor-heating-design/">Underfloor heating design</a></h4><p>Pipe layouts and heating zones, based on room-by-room heat losses.</p></div>
                 </article>
                 <article>
                   <span className="hs-tile" aria-hidden="true">
@@ -374,6 +380,10 @@ function HomePage() {
 
               <div className="hs-group">
                 <h3>Building Regulations compliance</h3>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">F</span>
+                  <div><h4><a href="/services/ventilation-strategy-report/">Ventilation strategy reports</a></h4><p>Part F airflow rates and system selection for homes and <span className="hs-nb">non-domestic</span> buildings.</p></div>
+                </article>
                 <article>
                   <span className="hs-tile" aria-hidden="true">L</span>
                   <div><h4><a href="/services/sap-calculations/">SAP calculations</a></h4><p>Part L energy calculations for new homes.</p></div>
@@ -393,12 +403,18 @@ function HomePage() {
               </div>
 
               <div className="hs-group">
-                <h3>Building performance</h3>
+                <h3>Building performance and planning</h3>
                 <article>
                   <span className="hs-tile" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3M5.300 5.300l2 2M16.700 16.700l2 2M18.700 5.300l-2 2M7.300 16.700l-2 2" /></svg>
                   </span>
                   <div><h4><a href="/services/daylight-sunlight-assessment/">Daylight and sunlight assessments</a></h4><p>Daylight, sunlight and overshadowing studies to BRE guidance (BR 209).</p></div>
+                </article>
+                <article>
+                  <span className="hs-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M7 21V6a3 3 0 0 1 3-3h4M4 21h6M12 3h7v3h-7ZM13 9.500l-2 5M15.500 9.500v5M18 9.500l2 5" /></svg>
+                  </span>
+                  <div><h4><a href="/services/light-pollution-assessment/">Artificial light pollution reports</a></h4><p>Light spill, glare and sky glow assessed to ILP guidance (GN01).</p></div>
                 </article>
                 <article>
                   <span className="hs-tile" aria-hidden="true">

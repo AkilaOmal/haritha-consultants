@@ -881,7 +881,7 @@
 .hs-table {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(5, auto);
+  grid-template-rows: repeat(6, auto);
   border: 1px solid var(--hs-rule);
   border-radius: 8px;
   background: var(--hs-card);
@@ -890,7 +890,7 @@
 
 .hs-group {
   display: grid;
-  grid-row: span 5;
+  grid-row: span 6;
   grid-template-rows: subgrid;
 }
 
